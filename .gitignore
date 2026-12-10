@@ -7,3 +7,6 @@ target/
 .env*
 benchmarks/data/
 benchmarks/results/*.tmp
+__pycache__/
+.vercel/
+.vercel
